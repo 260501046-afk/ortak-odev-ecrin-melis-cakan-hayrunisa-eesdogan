@@ -18,3 +18,11 @@ for i in range(1, 4):
         puan2 = puan2 + 1
     else:
         print("Yanlış")
+for i in range(1, 4):
+    print("Oyuncu 1:", i, "x 5 kaç?")
+    cevap = int(input())
+    if cevap == i * 5:
+        print("Doğru")
+        puan1 = puan1 + 1
+    else:
+        print("Yanlış")
